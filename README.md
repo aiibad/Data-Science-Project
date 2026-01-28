@@ -1,4 +1,3 @@
-# Data-Science-Project
 # Customer Churn Prediction: Proactive Retention Strategy
 
 ## 📌 Project Overview
